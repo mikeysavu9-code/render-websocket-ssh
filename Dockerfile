@@ -6,7 +6,7 @@ RUN apt-get update && apt-get install -y \
 
 RUN mkdir /var/run/sshd
 
-RUN useradd -rm -d /home/mikey -s /bin/bash -g root -G sudo -u 1000 mikey
+RUN useradd -rm -d /home/mikey -s /bin/bash -g root -u 1000 mikey
 RUN echo 'mikey:boma2026' | chpasswd
 
 WORKDIR /usr/src/app
